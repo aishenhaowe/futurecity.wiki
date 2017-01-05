@@ -1,1 +1,1 @@
-Future City CopyRight. Ltd.
+Copyright © Future City Technologies Co., Ltd.
