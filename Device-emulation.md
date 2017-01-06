@@ -1,4 +1,4 @@
-## The framework
+## Framework
 
 ## Interfaces
 
