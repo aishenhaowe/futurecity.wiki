@@ -1,1 +1,6 @@
-Device emulation
+# The framework
+
+# Interfaces
+
+# Protocol
+
