@@ -1,10 +1,10 @@
 1.All of the solution <br />
 2.Server Architecture <br />
-2.1 Application Integration 
-2.2 Things Integration 
-2.3 Context Management 
-2.4 Data Management 
-2.5 Device Management 
-2.6 Device Integration 
+2.1 Application Integration <br />
+2.2 Things Integration <br />
+2.3 Context Management <br />
+2.4 Data Management <br />
+2.5 Device Management <br />
+2.6 Device Integration <br />
 3.Device Architecture <br />
 4.Build System <br />
