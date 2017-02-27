@@ -1,4 +1,4 @@
-All of the solution
-Server Architecture
-Device Architecture
-Build System
+All of the solution <br />
+Server Architecture <br />
+Device Architecture <br />
+Build System <br />
