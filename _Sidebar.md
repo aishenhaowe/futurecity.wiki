@@ -1,4 +1,4 @@
-1. All of the solution <br />
+[1. All of the solution <br />](https://github.com/aishenhaowe/futurecity/wiki)
 [2. Server Architecture](https://github.com/aishenhaowe/futurecity/wiki/Server-Architecture)
 2.1 Application Integration <br />
 2.2 Things Integration <br />
