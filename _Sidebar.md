@@ -1,5 +1,5 @@
 [1. All of the solution <br />](https://github.com/aishenhaowe/futurecity/wiki)
-[2. Server Architecture](https://github.com/aishenhaowe/futurecity/wiki/Server-Architecture)
+[2. Server Architecture <br />](https://github.com/aishenhaowe/futurecity/wiki/Server-Architecture)
 [2.1 Application Integration <br />](https://github.com/aishenhaowe/futurecity/wiki/Application-Integration)
 2.2 Things Integration <br />
 2.3 Context Management <br />
