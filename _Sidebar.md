@@ -6,5 +6,7 @@
 [2.4 Data Management <br />](https://github.com/aishenhaowe/futurecity/wiki/Data-Management)
 [2.5 Device Management <br />](https://github.com/aishenhaowe/futurecity/wiki/Device-Management)
 [2.6 Device Integration <br />](https://github.com/aishenhaowe/futurecity/wiki/Device-Integration)
+[2.7 Log System <br />](https://github.com/aishenhaowe/futurecity/wiki/Log-System)
+[2.8 Configure System <br />](https://github.com/aishenhaowe/futurecity/wiki/Configure-System)
 [3. Device Architecture <br />](https://github.com/aishenhaowe/futurecity/wiki/Device-Architecture)
 [4. Build System <br />](https://github.com/aishenhaowe/futurecity/wiki/Build-System)
