@@ -3,8 +3,8 @@
 [2.1 Application Integration <br />](https://github.com/aishenhaowe/futurecity/wiki/Application-Integration)
 [2.2 Things Integration <br />](https://github.com/aishenhaowe/futurecity/wiki/Things-Integration)
 [2.3 Context Management <br />](https://github.com/aishenhaowe/futurecity/wiki/Context-Management)
-2.4 Data Management <br />
-2.5 Device Management <br />
-2.6 Device Integration <br />
-3. Device Architecture <br />
-4. Build System <br />
+[2.4 Data Management <br />](https://github.com/aishenhaowe/futurecity/wiki/Data-Management)
+[2.5 Device Management <br />](https://github.com/aishenhaowe/futurecity/wiki/Device-Management)
+[2.6 Device Integration <br />](https://github.com/aishenhaowe/futurecity/wiki/Device-Integration)
+[3. Device Architecture <br />](https://github.com/aishenhaowe/futurecity/wiki/Device-Architecture)
+[4. Build System <br />](https://github.com/aishenhaowe/futurecity/wiki/Build-System)
